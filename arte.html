@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galería de Arte - Galería Virtual</title>
+    <link rel="icon" type="image/png" href="arte/calamardo1.jpg" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="arte.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="arte/360_F_432657539_7DuTQOx9Hux8E2yESHxKPWJX8sArkSDi.jpg"
+                    alt="Logo Galería" /></a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="cursos.html" >Cursos</a></li>
+                <li><a href="arte.html" class="active">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-right">
+            <div class="user-menu">
+                <i class="fa-solid fa-user" id="userIcon"></i>
+                <div class="login-dropdown" id="loginDropdown">
+                    <form id="loginForm">
+                        <input type="email" id="loginEmail" placeholder="Correo electrónico" required />
+                        <input type="password" id="loginPassword" placeholder="Contraseña" required />
+                        <button type="submit">Iniciar sesión</button>
+                    </form>
+                    <p>O con Google</p>
+                    <button id="googleLoginBtn" class="google-btn">
+                        <i class="fa-brands fa-google"></i> Iniciar sesión con Google
+                    </button>
+                    <p>No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+                </div>
+            </div>
+
+            <div class="cart-icon" id="cartIcon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <div class="cart-dropdown" id="cartDropdown">
+                    <p>Tu carrito está vacío por ahora.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="arte-section">
+            <div class="arte-header">
+                <h2>Galería de proyectos</h2>
+            </div>
+
+            <div class="arte-tools">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Buscar titulo del proyecto">
+                    <button id="searchBtn">Buscar</button>
+                </div>
+                <button id="uploadArtBtn">Subir Proyecto</button>
+            </div>
+
+            <div id="addArtForm" class="modal hidden">
+                <div class="modal-content">
+                    <span id="closeForm" class="close-btn">&times;</span>
+                    <h3>Agregar nuevo proyecto</h3>
+
+                    <img id="imagePreview" class="preview hidden" alt="Vista previa">
+
+                    <input type="text" id="artName" placeholder="Título del proyecto" required>
+
+                    <div class="price-input">
+                        <span class="currency">S/</span>
+                        <input type="number" id="price" placeholder="Precio" required>
+                    </div>
+
+                    <textarea id="description" placeholder="Descripción" required></textarea>
+
+                    <button id="chooseThumbnailBtn">Elegir Miniatura</button>
+                    <input type="file" id="thumbnailFile" accept="image/*" class="hidden">
+
+                    <button id="chooseProjectFileBtn">Elegir Archivo del Proyecto</button>
+                    <input type="file" id="projectFile" accept=".rar,.zip,.pdf,.mp4,.mp3,.docx,.xlsx,.pptx,.psd,.ai"
+                        class="hidden">
+
+                    <p id="selectedFileName"></p>
+
+                    <button id="saveArt">Guardar Proyecto</button>
+                </div>
+            </div>
+
+            <div id="gallery" class="gallery"></div>
+
+            <div id="detailsModal" class="modal hidden">
+                <div class="modal-content details-box">
+                    <span id="closeDetails" class="close-btn">&times;</span>
+
+                    <img id="detailsThumb" alt="Miniatura">
+                    <h2 id="detailsName"></h2>
+                    <h4 id="detailsArtist"></h4>
+                    <p id="detailsDesc"></p>
+                    <p class="price" id="detailsPrice"></p>
+
+                    <button id="downloadFileBtn">Descargar archivo</button>
+                    <button id="deleteArtBtn" class="delete-btn">Eliminar</button>
+
+                    <h3>Comentarios</h3>
+                    <div id="commentsList"></div>
+
+                    <h4>Añadir comentario</h4>
+                    <select id="ratingInput">
+                        <option value="5">★★★★★</option>
+                        <option value="4">★★★★</option>
+                        <option value="3">★★★</option>
+                        <option value="2">★★</option>
+                        <option value="1">★</option>
+                    </select>
+
+                    <textarea id="commentInput" placeholder="Escribe un comentario..."></textarea>
+
+                    <button id="addCommentBtn">Enviar comentario</button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2025 Galería Virtual | Todos los derechos reservados</p>
+    </footer>
+
+    <script type="module" src="firebase.js"></script>
+    <script type="module" src="mainsesion.js"></script>
+    <script type="module" src="arte.js" defer></script>
+
+</body>
+
+</html>

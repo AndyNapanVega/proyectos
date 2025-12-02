@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cursos - Galería Virtual</title>
+
+    <link rel="icon" type="image/png" href="arte/calamardo1.jpg" />
+    <link rel="stylesheet" href="cdnjs.cloudflare.com" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="cursos.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="arte/360_F_432657539_7DuTQOx9Hux8E2yESHxKPWJX8sArkSDi.jpg"
+                    alt="Logo Galería" /></a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="cursos.html" class="active">Cursos</a></li>
+                <li><a href="arte.html">Galeria</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-right">
+            <div class="user-menu">
+                <i class="fa-solid fa-user" id="userIcon"></i>
+                <div class="login-dropdown" id="loginDropdown">
+                    <form id="loginForm">
+                        <input type="email" id="loginEmail" placeholder="Correo electrónico" required />
+                        <input type="password" id="loginPassword" placeholder="Contraseña" required />
+                        <button type="submit">Iniciar sesión</button>
+                    </form>
+                    <p>O con Google</p>
+                    <button id="googleLoginBtn" class="google-btn">
+                        <i class="fa-brands fa-google"></i> Iniciar sesión con Google
+                    </button>
+                    <p>No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+                </div>
+            </div>
+
+            <div class="cart-icon" id="cartIcon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <div class="cart-dropdown" id="cartDropdown">
+                    <p>Tu carrito está vacío por ahora.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="cursos-main">
+        <h1>Cursos Destacados</h1>
+        <p>Aprende nuevas habilidades con nuestros cursos creados por expertos.</p>
+
+        <div class="cursos-container">
+            <div class="curso-card" data-titulo="Curso Completo de Python"
+                data-descripcion="Este curso intensivo cubre todo lo que necesitas saber para convertirte en un desarrollador Python competente. Incluye ejercicios prácticos, proyectos finales y acceso a una comunidad de aprendizaje. Perfecto para principiantes."
+                data-enlace="#">
+                <img src="https://codificandobits.com/media/curso-python-nivel-basico.png" alt="Curso Python">
+                <div class="curso-info">
+                    <h3>Curso Completo de Python</h3>
+                    <p>Aprende los fundamentos de Python, desde variables hasta programación orientada a objetos.</p>
+                </div>
+            </div>
+
+            <div class="curso-card" data-titulo="Diseño 3D con Blender"
+                data-descripcion="Un curso práctico para crear personajes y entornos 3D impresionantes. Aprenderás las herramientas clave de Blender, desde la interfaz básica hasta técnicas avanzadas de animación y escultura digital."
+                data-enlace="#">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL23oL1U9a4JXksiGaG-je94ttlioW6zlBvQ&s" alt="Curso Blender 3D">
+                <div class="curso-info">
+                    <h3>Diseño 3D con Blender</h3>
+                    <p>Domina el arte del modelado, texturizado y renderizado en 3D con Blender.</p>
+                </div>
+            </div>
+
+            <div class="curso-card" data-titulo="Desarrollo Web Frontend"
+                data-descripcion="Crea tu propio portafolio web desde cero. Este curso se centra en las mejores prácticas de diseño responsivo y la interactividad con JavaScript puro."
+                data-enlace="#">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvVUoijSmlttU-JVIzz8B1RZqyBi6k8Ee4rQ&s" alt="Desarrollo Web">
+                <div class="curso-info">
+                    <h3>Desarrollo Web Frontend</h3>
+                    <p>Aprende HTML5, CSS3 y JavaScript para crear sitios web modernos y responsivos.</p>
+                </div>
+            </div>
+
+            <div class="curso-card" data-titulo="Introducción a Data Science"
+                data-descripcion="Descubre cómo extraer información valiosa de los datos utilizando librerías de Python como Pandas y Scikit-learn. Un primer paso en la ciencia de datos."
+                data-enlace="#">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgoUq0qtuM5DhCAVDyylugLRnzxg4hHCF05g&s" alt="Data Science">
+                <div class="curso-info">
+                    <h3>Introducción a Data Science</h3>
+                    <p>Explora el mundo del análisis de datos, machine learning y visualización.</p>
+                </div>
+            </div>
+
+            <div class="curso-card" data-titulo="Marketing Digital Estratégico"
+                data-descripcion="Aprende a aumentar la visibilidad de tu marca y a atraer clientes potenciales utilizando herramientas y técnicas de marketing digital modernas."
+                data-enlace="#">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ08MKMPbeG4mkCPRTfOt6lunfy-U4KRgvTgg&s" alt="Marketing Digital">
+                <div class="curso-info">
+                    <h3>Marketing Digital Estratégico</h3>
+                    <p>Domina SEO, SEM y estrategias de redes sociales para impulsar cualquier proyecto.</p>
+                </div>
+            </div>
+
+
+            <div class="curso-card" data-titulo="Proyectos IoT con Arduino"
+                data-descripcion="Curso de hardware y software donde aprenderás a usar sensores, microcontroladores y a conectar tus proyectos a la nube para construir soluciones IoT funcionales."
+                data-enlace="#">
+                <img src="https://i.ytimg.com/vi/UFCmTZUoZ1M/maxresdefault.jpg" alt="Arduino IoT">
+                <div class="curso-info">
+                    <h3>Proyectos IoT con Arduino</h3>
+                    <p>Crea dispositivos inteligentes conectados a internet utilizando Arduino.</p>
+                </div>
+            </div>
+
+            <div class="curso-card" data-titulo="UX/UI Design Principles"
+                data-descripcion="Desde el wireframing hasta prototipos de alta fidelidad, este curso te enseña los principios del diseño centrado en el usuario utilizando herramientas como Figma o Sketch."
+                data-enlace="#">
+                <img src="https://img.freepik.com/vector-gratis/fondo-degradado-ui-ux_23-2149052117.jpg?semt=ais_hybrid&w=740&q=80" alt="UX/UI Design">
+                <div class="curso-info">
+                    <h3>UX/UI Design Principles</h3>
+                    <p>Aprende a diseñar interfaces intuitivas y experiencias de usuario excepcionales.</p>
+                </div>
+            </div>
+
+            <div class="curso-card" data-titulo="Desarrollo de Videojuegos"
+                data-descripcion="Un curso divertido para aprender los fundamentos de la lógica de videojuegos, la física y la interactividad. Crea tu primer juego funcional al finalizar el curso."
+                data-enlace="#">
+                <img src="https://img.freepik.com/vector-premium/ilustracion-vectorial-desarrollo-videojuegos-programacion-juegos-codificacion-plantillas-dibujadas-mano_2175-15239.jpg" alt="Desarrollo de Videojuegos">
+                <div class="curso-info">
+                    <h3>Desarrollo de Videojuegos</h3>
+                    <p>Iníciate en la creación de videojuegos 2D y 3D usando Unity y C#.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="curso-detalle" class="curso-detalle-popup">
+            <div class="detalle-content">
+                <span class="close-btn">&times;</span>
+                <h2 id="detalle-titulo"></h2>
+                <p id="detalle-descripcion"></p>
+                <a href="#" id="detalle-enlace" class="view-all-button">Inscribirse ahora</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2025 Galería Virtual | Todos los derechos reservados</p>
+    </footer>
+
+    <script type="module" src="firebase.js"></script>
+    <script type="module" src="mainsesion.js"></script>
+
+    <script src="cursos.js"></script>
+</body>
+
+</html>

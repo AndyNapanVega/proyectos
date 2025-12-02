@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería Virtual</title>
+    <link rel="icon" type="image/png" href="arte/calamardo1.jpg" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="arte/360_F_432657539_7DuTQOx9Hux8E2yESHxKPWJX8sArkSDi.jpg"
+                    alt="Logo Galería" /></a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="cursos.html" >Cursos</a></li>
+                <li><a href="arte.html">Galeria</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-right">
+            <div class="user-menu">
+                <i class="fa-solid fa-user" id="userIcon"></i>
+                <div class="login-dropdown" id="loginDropdown">
+                    <form id="loginForm">
+                        <input type="email" id="loginEmail" placeholder="Correo electrónico" required />
+                        <input type="password" id="loginPassword" placeholder="Contraseña" required />
+                        <button type="submit">Iniciar sesión</button>
+                    </form>
+
+                    <p>O con Google</p>
+
+                    <button id="googleLoginBtn" class="google-btn">
+                        <i class="fa-brands fa-google"></i> Iniciar sesión con Google
+                    </button>
+
+                    <p>No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+                </div>
+
+            </div>
+
+            <div class="cart-icon" id="cartIcon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <div class="cart-dropdown" id="cartDropdown">
+                    <p>Tu carrito está vacío por ahora.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>
+                Comparte tu creatividad y llega más lejos en GV
+            </h1>
+            <p>
+                Nuestra plataforma permite a estudiantes exponer y vender sus trabajos de diseño,
+                ilustración, desarrollo de software y más.
+                <br>
+                <br>
+                <p>Haz que tus ideas brillen,
+                gana visibilidad y fomenta tu emprendimiento creativo.</p>
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Creaciones Estudiantiles Destacadas</h2>
+        <p >
+            <strong>Descubre y apoya los trabajos de nuestros estudiantes.
+                Cada creación refleja talento y pasión,
+                    y está disponible para que la explores y adquieras.</strong>
+        </p>
+        <br>
+        <div class="grid">
+            <div class="card"><img
+                    src="https://rogerbit.com/wprb/wp-content/uploads/2022/09/portada-1-820x461.png">
+                <p><strong>Control de luces con Arduino</strong></p>
+            <p>Un proyecto que automatiza luces usando sensores y Arduino.</p>
+            </div>
+            <div class="card"><img
+                    src="https://www.lawebdelprogramador.com/usr/352000/352736/5ea7192975bc1-adv.png">
+                <p><strong>Juego de adivinanza en Python</strong></p>
+            <p>Un divertido juego interactivo que pone a prueba tu lógica.</p>
+            </div>
+            <div class="card"><img
+                    src="https://i.pinimg.com/originals/39/c0/a3/39c0a3ce8e7c5f84d668e8af212ad0f4.jpg" oncontextmenu="return false" draggable="false">
+                <p><strong>Poster digital creativo</strong></p>
+            <p>Un diseño digital para promover la sostenibilidad.</p>
+            </div>
+            <div class="card"><img
+                    src="https://i.ytimg.com/vi/RUsVpe_wZB0/maxresdefault.jpg" >
+                <p><strong>Sensor de temperatura con Arduino</strong></p>
+            <p>Monitorea la temperatura y activa alertas automáticamente.</p>
+            </div>
+            <div class="card"><img
+                    src="https://static-cse.canva.com/blob/1105224/PORTFOLIO_IMG1.PNG" oncontextmenu="return false" draggable="false">
+                <p><strong>Portfolio Web Interactivo</strong></p>
+            <p>Un sitio web dinámico para mostrar trabajos creativos y proyectos.</p>
+            </div>
+            <div class="card"><img
+                    src="https://i.blogs.es/02367b/to-do-reminder/650_1200.jpg">
+                <p><strong>App de recordatorios estudiantiles</strong></p>
+            <p>Organiza tareas y recordatorios de manera sencilla y eficiente.</p>
+            </div>
+            <div class="card"><img 
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNzbT-No8Ta9Y2QmDyk9jvZy7vuIKk0aC-iA&s" oncontextmenu="return false" draggable="false">
+                <p><strong>Ilustración digital de fantasía</strong></p>
+            <p>Una obra creativa que mezcla imaginación y color digital.</p>
+            </div>
+            <div class="card"><img 
+                    src="https://www.skillshare.com/blog/wp-content/uploads/2023/12/Skillshare-how-to-use-blender-example-project-1-1024x564.jpg">
+                <p><strong>Animación corta en Blender</strong></p>
+            <p>Una animación 3D que cuenta una historia en pocos segundos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color:#fffbe6;">
+        <h2>Creadores Destacados</h2>
+        <div class="grid">
+            <div class="card"
+                    style="background-color: #e6e0c3;">
+                <img src="https://media.istockphoto.com/id/1090878494/es/foto/retrato-de-joven-sonriente-a-hombre-guapo-en-camiseta-polo-azul-aislado-sobre-fondo-gris-de.jpg?s=612x612&w=0&k=20&c=dHFsDEJSZ1kuSO4wTDAEaGOJEF-HuToZ6Gt-E2odc6U=" 
+                    style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <p>Sevastián Rivera</p>
+            </div>
+            <div class="card" style="background-color: #e6e0c3;">
+                <img src="https://media.istockphoto.com/id/1389348844/es/foto/foto-de-estudio-de-una-hermosa-joven-sonriendo-mientras-est%C3%A1-de-pie-sobre-un-fondo-gris.jpg?s=612x612&w=0&k=20&c=kUufmNoTnDcRbyeHhU1wRiip-fNjTWP9owjHf75frFQ="
+                    style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <p>Camila Torres</p>
+            </div>
+            <div class="card" style="background-color: #e6e0c3;"
+                style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <img src="https://media.istockphoto.com/id/936315248/es/foto/retrato-de-hombre-serio-con-camiseta-amarilla.jpg?s=612x612&w=0&k=20&c=w4tIntz9zrOgRYO23anyiFCxxX8xeRjWU-tOR0NmhXU="
+                    style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <p>Alejandro Delgado</p>
+            </div>
+            <div class="card" style="background-color: #e6e0c3;"
+                style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <img src="https://media.istockphoto.com/id/1356502722/es/foto/retrato-de-una-joven-bonita-y-positiva-sonriendo-y-mirando-a-la-c%C3%A1mara-de-pie-sobre-un-fondo.jpg?s=612x612&w=0&k=20&c=faSLdPeCUkuV-u0z3c20hm7jn1zrUscru3sjrq8VjNk="
+                    style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <p>Renata Morales</p>
+            </div>
+            <div class="card" style="background-color: #e6e0c3;">
+                <img src="https://img.freepik.com/foto-gratis/vista-frontal-hombre-posando_23-2148364843.jpg?semt=ais_hybrid&w=740&q=80"
+                    style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <p>Tomás Villalobos</p>
+            </div>
+            <div class="card" style="background-color: #e6e0c3;"
+                style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <img src="https://www.shutterstock.com/image-photo/portrait-caucasian-woman-no-expression-600nw-1529096576.jpg"
+                    style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <p>Lucía Andrade</p>
+            </div>
+            <div class="card" style="background-color: #e6e0c3;"
+                style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <img src="https://thumbs.dreamstime.com/b/ninguna-cara-limpia-natural-del-maquillaje-de-la-muchacha-morena-joven-sin-ning%C3%BAn-m-69264089.jpg"
+                    style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <p>Martina Valdés</p>
+            </div>
+            <div class="card" style="background-color: #e6e0c3;"
+                style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <img src="https://img.freepik.com/psd-gratis/hombre-expresivo-haciendo-gestos_23-2150198670.jpg?semt=ais_hybrid&w=740&q=80"
+                    style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+                <p>Diego Herrera</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2025 Galería Virtual | Todos los derechos reservados</p>
+    </footer>
+
+    <script type="module" src="firebase.js"></script>
+    <script type="module" src="mainsesion.js"></script>
+
+</body>
+
+</html>
